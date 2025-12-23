@@ -1,0 +1,20 @@
+{
+  "welcomeFile": "/salesorders/webapp/index.html",
+  "authenticationMethod": "route",
+  "sessionTimeout": 100,
+
+  "routes": [
+    {
+      "source": "^/salesorders/webapp/(.*)$",
+      "target": "$1",
+      "localDir": "salesorders/webapp",
+      "authenticationType": "xsuaa"
+    },
+    {
+      "source": "^/catalog/(.*)$",
+      "destination": "srv-api",
+      "authenticationType": "xsuaa"
+    }
+  ]
+}
+ 
